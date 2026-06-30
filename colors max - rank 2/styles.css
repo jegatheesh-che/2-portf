@@ -1,0 +1,246 @@
+@import url('https://fonts.googleapis.com/css2?family=Anton&family=Playfair+Display:ital,wght@1,900&display=swap');
+
+:root {
+  /* Maximalist Clashing Palette */
+  --bg: #000000;
+  --neon-green: #ccff00;
+  --hot-pink: #ff00ff;
+  --electric-blue: #0033ff;
+  --chrome-yellow: #ffcc00;
+  
+  --font-bold: 'Anton', sans-serif;
+  --font-serif: 'Playfair Display', serif;
+  
+  --safe-bottom: env(safe-area-inset-bottom, 20px);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
+  cursor: none; /* Custom inverted cursor */
+}
+
+body {
+  background-color: var(--bg);
+  color: #fff;
+  font-family: 'Anton', sans-serif;
+  overflow-x: hidden;
+  min-height: 100vh;
+}
+
+/* Custom Cursor */
+.custom-cursor {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 40px;
+  height: 40px;
+  background-color: #fff;
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 999999;
+  transform: translate(-50%, -50%);
+  mix-blend-mode: difference;
+  transition: transform 0.1s;
+}
+
+/* Typography Chaos */
+.text-massive {
+  font-size: clamp(6rem, 18vw, 20rem);
+  line-height: 0.8;
+  text-transform: uppercase;
+  margin: 0;
+}
+.text-stroke {
+  color: transparent;
+  -webkit-text-stroke: 2px var(--neon-green);
+}
+.text-stroke-pink {
+  color: transparent;
+  -webkit-text-stroke: 2px var(--hot-pink);
+}
+.text-serif {
+  font-family: var(--font-serif);
+  text-transform: none;
+}
+.text-clash {
+  color: var(--chrome-yellow);
+  text-shadow: 4px 4px 0px var(--electric-blue);
+}
+
+/* Sticker Elements */
+.sticker {
+  position: absolute;
+  padding: 10px 20px;
+  background: var(--neon-green);
+  color: black;
+  font-family: sans-serif;
+  font-weight: 900;
+  text-transform: uppercase;
+  border-radius: 50px;
+  border: 3px solid black;
+  box-shadow: 4px 4px 0 var(--electric-blue);
+  z-index: 50;
+  transform: rotate(-10deg);
+}
+
+/* Layout Elements */
+.section {
+  position: relative;
+  width: 100vw;
+  overflow: hidden;
+}
+
+.hero {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  background: var(--bg);
+}
+
+/* Marquee */
+.marquee-container {
+  overflow: hidden;
+  white-space: nowrap;
+  background-color: var(--electric-blue);
+  color: var(--neon-green);
+  padding: 20px 0;
+  border-top: 5px solid var(--neon-green);
+  border-bottom: 5px solid var(--neon-green);
+  position: relative;
+  z-index: 10;
+}
+.marquee-text {
+  display: inline-block;
+  font-size: 5rem;
+  text-transform: uppercase;
+}
+
+/* Pinned Gallery (More Scroll to Explore) */
+.gallery-pin-wrap {
+  height: 100vh; /* Pinned height */
+  width: 100vw;
+  background-color: var(--hot-pink);
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.gallery-center-text {
+  position: absolute;
+  z-index: 10;
+  color: var(--neon-green);
+  text-align: center;
+  mix-blend-mode: difference;
+}
+.fly-img {
+  position: absolute;
+  width: 300px;
+  height: 400px;
+  object-fit: cover;
+  border: 5px solid var(--chrome-yellow);
+  box-shadow: 15px 15px 0 black;
+  /* Positions will be controlled by GSAP, initially hidden/offscreen */
+}
+
+/* Merch Section */
+.merch-section {
+  padding: 100px 20px 200px 20px;
+  background: var(--chrome-yellow);
+  color: black;
+  position: relative;
+}
+.merch-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 50px;
+  margin-top: 50px;
+}
+.merch-item {
+  border: 8px solid black;
+  background: var(--bg);
+  color: white;
+  padding: 20px;
+  position: relative;
+  transition: transform 0.2s;
+}
+.merch-item:hover {
+  transform: translate(-10px, -10px);
+  box-shadow: 15px 15px 0 var(--electric-blue);
+}
+.merch-img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  border: 3px solid white;
+  margin-bottom: 20px;
+  filter: contrast(1.5) saturate(1.5);
+}
+
+/* Desktop Nav */
+.desktop-nav {
+  position: fixed;
+  top: 0; left: 0; width: 100%;
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  z-index: 1000;
+  mix-blend-mode: difference;
+}
+.desktop-nav a {
+  color: white;
+  text-decoration: none;
+  font-size: 2rem;
+  text-transform: uppercase;
+}
+.nav-links {
+  display: flex;
+  gap: 40px;
+}
+
+/* Mobile App Bottom Nav */
+.mobile-nav {
+  display: none;
+  position: fixed;
+  bottom: 0; left: 0; width: 100%;
+  background: var(--bg);
+  border-top: 3px solid var(--neon-green);
+  padding: 15px 10px var(--safe-bottom);
+  z-index: 10000;
+}
+.mobile-nav-inner {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+.nav-btn {
+  color: white;
+  text-decoration: none;
+  font-size: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+}
+.nav-btn.active {
+  color: var(--neon-green);
+  text-shadow: 2px 2px 0 var(--hot-pink);
+}
+.nav-label {
+  font-size: 0.8rem;
+  font-family: sans-serif;
+  font-weight: 900;
+}
+
+@media (max-width: 768px) {
+  .desktop-nav { display: none; }
+  .mobile-nav { display: block; }
+  .fly-img { width: 150px; height: 200px; }
+  .text-massive { font-size: 4rem; }
+}

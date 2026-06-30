@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>STUDIO VISUAL | Graphic Designer</title>
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@700&display=swap" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Custom Cursor -->
+    <div class="cursor"></div>
+
+    <!-- Navigation -->
+    <nav class="nav">
+        <div class="logo">VISUAL.</div>
+        <div class="nav-links">
+            <a href="#work" class="nav-item">WORK</a>
+            <a href="#about" class="nav-item">ABOUT</a>
+            <a href="#contact" class="nav-item btn-primary">HIRE ME</a>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="hero-content">
+                <h1 class="hero-title text-reveal">
+                    <span>BOLD</span>
+                    <span class="outline-text">IDEAS.</span><br>
+                    <span>BRUTAL</span>
+                    <span>DESIGN.</span>
+                </h1>
+                <p class="hero-sub text-reveal">Digital & Print Art Direction based in New York.</p>
+                
+                <!-- Spinning badge -->
+                <div class="badge-container">
+                    <svg class="spinning-badge" viewBox="0 0 100 100" width="120" height="120">
+                        <defs>
+                            <path id="circle" d="M 50, 50 m -37, 0 a 37,37 0 1,1 74,0 a 37,37 0 1,1 -74,0"/>
+                        </defs>
+                        <text font-size="14" font-weight="bold" fill="var(--color-bg)">
+                            <textPath href="#circle">
+                                CREATIVE VISUAL DESIGN ✷ CREATIVE VISUAL DESIGN ✷
+                            </textPath>
+                        </text>
+                    </svg>
+                    <div class="badge-center">↓</div>
+                </div>
+            </div>
+            
+            <!-- Floating graphic elements (Upgraded with small shapes) -->
+            <div class="floating-shape shape-small-1"></div>
+            <div class="floating-shape shape-small-2"></div>
+            <div class="floating-shape shape-small-3"></div>
+            <div class="floating-shape shape-small-4"></div>
+            <div class="floating-shape shape-small-5"></div>
+            <div class="floating-shape shape-small-6"></div>
+        </section>
+
+        <!-- Marquee Divider -->
+        <div class="marquee-wrapper border-top border-bottom bg-pink text-dark">
+            <div class="marquee">
+                <span>BRAND IDENTITY ✷ POSTER DESIGN ✷ TYPOGRAPHY ✷ 3D RENDER ✷ WEB DESIGN ✷ </span>
+                <span>BRAND IDENTITY ✷ POSTER DESIGN ✷ TYPOGRAPHY ✷ 3D RENDER ✷ WEB DESIGN ✷ </span>
+            </div>
+        </div>
+
+        <!-- Horizontal Scroll Section -->
+        <section id="work" class="horizontal-scroll-section border-bottom">
+            <div class="horizontal-container">
+                
+                <!-- Intro Panel -->
+                <div class="panel intro-panel bg-dark text-light">
+                    <h2 class="section-title">SELECTED<br>WORKS</h2>
+                    <p>Scroll to explore the archive.</p>
+                </div>
+
+                <!-- Portfolio Panels -->
+                <div class="panel bg-blue">
+                    <div class="project-card">
+                        <img src="https://images.unsplash.com/photo-1627552245715-77d79bbf6fe2?q=80&w=800&auto=format&fit=crop" alt="Abstract Poster">
+                        <div class="project-info">
+                            <h3>NEON VOID</h3>
+                            <span>Poster Series</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="panel bg-yellow">
+                    <div class="project-card">
+                        <img src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?q=80&w=800&auto=format&fit=crop" alt="Brand Identity">
+                        <div class="project-info">
+                            <h3>AURA</h3>
+                            <span>Brand Identity</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="panel bg-pink">
+                    <div class="project-card">
+                        <img src="https://images.unsplash.com/photo-1558655146-d09347e92766?q=80&w=800&auto=format&fit=crop" alt="Typography layout">
+                        <div class="project-info">
+                            <h3>TYPE 01</h3>
+                            <span>Editorial Design</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="panel bg-light">
+                    <div class="project-card">
+                        <img src="https://images.unsplash.com/photo-1604871000636-074fa5117945?q=80&w=800&auto=format&fit=crop" alt="3D Art">
+                        <div class="project-info text-dark">
+                            <h3>CHROMA</h3>
+                            <span>3D Illustration</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Marquee Divider (Reverse) -->
+        <div class="marquee-wrapper border-bottom bg-blue text-dark">
+            <div class="marquee reverse">
+                <span>LET'S WORK TOGETHER ✷ AVAILABLE FOR FREELANCE ✷ LET'S WORK TOGETHER ✷ </span>
+                <span>LET'S WORK TOGETHER ✷ AVAILABLE FOR FREELANCE ✷ LET'S WORK TOGETHER ✷ </span>
+            </div>
+        </div>
+
+        <!-- Footer / Contact -->
+        <footer id="contact" class="footer">
+            <div class="footer-grid">
+                <div class="footer-left">
+                    <h2 class="huge-text">SAY<br>HELLO</h2>
+                </div>
+                <div class="footer-right">
+                    <form class="brutal-form">
+                        <div class="form-group">
+                            <label>NAME</label>
+                            <input type="text" placeholder="John Doe">
+                        </div>
+                        <div class="form-group">
+                            <label>EMAIL</label>
+                            <input type="email" placeholder="john@example.com">
+                        </div>
+                        <div class="form-group">
+                            <label>MESSAGE</label>
+                            <textarea placeholder="Tell me about your project..."></textarea>
+                        </div>
+                        <button type="submit" class="btn-primary huge-btn">SUBMIT</button>
+                    </form>
+                </div>
+            </div>
+        </footer>
+    </main>
+
+    <!-- GSAP & Plugins -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    
+    <!-- Custom Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>

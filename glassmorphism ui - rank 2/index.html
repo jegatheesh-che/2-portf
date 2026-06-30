@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Glassmorphism Video Portfolio</title>
+    
+    <link rel="stylesheet" href="styles.css">
+    
+    <!-- GSAP & ScrollTrigger -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    
+    <!-- FontAwesome for App Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Dynamic Background Orbs -->
+    <div class="bg-container">
+        <div class="orb orb-1"></div>
+        <div class="orb orb-2"></div>
+        <div class="orb orb-3"></div>
+    </div>
+
+    <div class="app-container">
+
+        <!-- Desktop Navigation (Hidden on Mobile) -->
+        <nav class="desktop-nav">
+            <div class="logo">Kaelen.Edit</div>
+            <div class="links">
+                <a href="#home" class="active">Home</a>
+                <a href="#work">Work</a>
+                <a href="#contact">Contact</a>
+            </div>
+        </nav>
+
+        <!-- Hero / Showreel -->
+        <section id="home" class="glass-panel hero-glass gs-reveal">
+            <div class="hero-content">
+                <p style="text-transform: uppercase; letter-spacing: 3px; font-weight: 600; color: var(--accent); margin-bottom: 10px;">Freelance Video Editor</p>
+                <h1 style="margin-bottom: 20px;">Cutting through the noise.</h1>
+                <p style="margin-bottom: 30px;">Cinematic storytelling, motion graphics, and high-end color grading for brands and creators.</p>
+                <a href="#" class="glass-btn"><i class="fas fa-play" style="margin-right: 10px;"></i> Play Showreel 2024</a>
+            </div>
+        </section>
+
+        <!-- Projects / Video Grid -->
+        <section id="work">
+            <div class="projects-header gs-reveal">
+                <h2>Featured Edits</h2>
+                <a href="#" style="color: white; text-decoration: none; font-size: 0.9rem;">View All <i class="fas fa-arrow-right"></i></a>
+            </div>
+
+            <div class="video-carousel">
+                
+                <div class="glass-panel video-card gs-stagger">
+                    <div class="video-thumbnail">
+                        <img src="https://images.unsplash.com/photo-1536240478700-b869070f9279?q=80&w=800&auto=format&fit=crop" alt="Music Video">
+                        <div class="play-btn"><i class="fas fa-play"></i></div>
+                    </div>
+                    <div class="video-info">
+                        <h3>Neon Nights - Music Video</h3>
+                        <p>Editing & Color Grading</p>
+                    </div>
+                </div>
+
+                <div class="glass-panel video-card gs-stagger">
+                    <div class="video-thumbnail">
+                        <img src="https://images.unsplash.com/photo-1540655037529-dec9e15e3f49?q=80&w=800&auto=format&fit=crop" alt="Commercial">
+                        <div class="play-btn"><i class="fas fa-play"></i></div>
+                    </div>
+                    <div class="video-info">
+                        <h3>Nike Action - Commercial</h3>
+                        <p>Motion Graphics & VFX</p>
+                    </div>
+                </div>
+
+                <div class="glass-panel video-card gs-stagger">
+                    <div class="video-thumbnail">
+                        <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?q=80&w=800&auto=format&fit=crop" alt="Documentary">
+                        <div class="play-btn"><i class="fas fa-play"></i></div>
+                    </div>
+                    <div class="video-info">
+                        <h3>Urban Decay - Documentary</h3>
+                        <p>Lead Editor</p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Contact Glass -->
+        <section id="contact" class="glass-panel contact-glass gs-reveal">
+            <h2>Ready to collaborate?</h2>
+            <p style="margin-bottom: 30px;">Let's create something visually stunning together.</p>
+            <a href="mailto:hello@kaelen.edit" class="glass-btn" style="background: var(--accent); border-color: var(--accent);">Get in Touch</a>
+        </section>
+
+    </div>
+
+    <!-- Mobile Bottom Navigation (App-like) -->
+    <nav class="mobile-nav">
+        <div class="glass-panel mobile-nav-inner">
+            <a href="#home" class="nav-item active">
+                <i class="fas fa-home"></i>
+                <span class="nav-label">Home</span>
+            </a>
+            <a href="#work" class="nav-item">
+                <i class="fas fa-film"></i>
+                <span class="nav-label">Work</span>
+            </a>
+            <a href="#contact" class="nav-item">
+                <i class="fas fa-envelope"></i>
+                <span class="nav-label">Contact</span>
+            </a>
+        </div>
+    </nav>
+
+    <!-- Custom GSAP Logic -->
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>PopDrop! | GenZ Toy Shop</title>
+    
+    <link rel="stylesheet" href="styles.css">
+    
+    <!-- GSAP & ScrollTrigger -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    
+    <!-- FontAwesome for App Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <div class="app-container">
+
+        <!-- Desktop Navigation (Hidden on Mobile) -->
+        <nav class="desktop-nav">
+            <a href="#" class="logo">PopDrop! 🍬</a>
+            <div class="links">
+                <a href="#home" class="active">Home</a>
+                <a href="#shop">Shop</a>
+                <a href="#categories">Categories</a>
+            </div>
+            <a href="#" class="clay-btn" style="padding: 10px 30px; font-size: 1rem;"><i class="fas fa-shopping-cart"></i> Cart</a>
+        </nav>
+
+        <!-- Floating Cart Button (Mobile only) -->
+        <div class="fab-cart bouncy-enter">
+            <i class="fas fa-shopping-bag"></i>
+        </div>
+
+        <!-- Hero / Promo -->
+        <section id="home" class="clay-card-mint hero-clay bouncy-enter">
+            <p style="text-transform: uppercase; letter-spacing: 2px; color: #00796B; margin-bottom: 10px;">New Drop Live</p>
+            <h1 style="color: #004D40; margin-bottom: 20px;">Squish.<br>Squeeze.<br>Pop!</h1>
+            <p style="color: #00796B; margin-bottom: 30px;">The softest, weirdest, and most satisfying desk toys on the internet.</p>
+            <a href="#shop" class="clay-btn squish-btn" style="background-color: var(--clay-yellow);">Shop The Drop</a>
+        </section>
+
+        <!-- Featured Toys Grid/Carousel -->
+        <section id="shop">
+            <h2 style="text-align: center; color: #880E4F;" class="bouncy-enter">Trending Now 🔥</h2>
+
+            <div class="toys-carousel">
+                
+                <div class="clay-card-pink toy-card bouncy-stagger">
+                    <div class="toy-img-wrap">
+                        👾
+                    </div>
+                    <div>
+                        <h3 style="font-size: 1.8rem; margin-bottom: 5px;">Jelly Blob</h3>
+                        <p style="color: #C2185B;">Ultra-soft desk buddy</p>
+                    </div>
+                    <div class="toy-price">$12.99</div>
+                    <button class="clay-btn squish-btn" style="width: 100%;">Add to Cart</button>
+                </div>
+
+                <div class="clay-card-lavender toy-card bouncy-stagger">
+                    <div class="toy-img-wrap">
+                        🦄
+                    </div>
+                    <div>
+                        <h3 style="font-size: 1.8rem; margin-bottom: 5px;">Uni-Pop</h3>
+                        <p style="color: #512DA8;">Satisfying bubble popper</p>
+                    </div>
+                    <div class="toy-price">$14.99</div>
+                    <button class="clay-btn squish-btn" style="width: 100%;">Add to Cart</button>
+                </div>
+
+                <div class="clay-card-yellow toy-card bouncy-stagger">
+                    <div class="toy-img-wrap">
+                        🫠
+                    </div>
+                    <div>
+                        <h3 style="font-size: 1.8rem; margin-bottom: 5px;">Melt Face</h3>
+                        <p style="color: #F57F17;">Slow-rising stress foam</p>
+                    </div>
+                    <div class="toy-price">$9.99</div>
+                    <button class="clay-btn squish-btn" style="width: 100%;">Add to Cart</button>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Categories -->
+        <section id="categories">
+            <div class="category-grid">
+                <div class="clay-card-mint cat-card bouncy-stagger squish-btn">
+                    <div style="font-size: 3rem; margin-bottom: 10px;">🫧</div>
+                    Fidgets
+                </div>
+                <div class="clay-card-lavender cat-card bouncy-stagger squish-btn">
+                    <div style="font-size: 3rem; margin-bottom: 10px;">🧸</div>
+                    Plushies
+                </div>
+            </div>
+        </section>
+
+    </div>
+
+    <!-- Mobile Bottom Navigation (App-like) -->
+    <nav class="mobile-nav">
+        <div class="mobile-nav-inner">
+            <a href="#home" class="nav-item active squish-btn">
+                <i class="fas fa-home"></i>
+                <span class="nav-label">Home</span>
+            </a>
+            <a href="#shop" class="nav-item squish-btn">
+                <i class="fas fa-search"></i>
+                <span class="nav-label">Discover</span>
+            </a>
+            <a href="#categories" class="nav-item squish-btn">
+                <i class="fas fa-heart"></i>
+                <span class="nav-label">Wishlist</span>
+            </a>
+            <a href="#" class="nav-item squish-btn">
+                <i class="fas fa-user"></i>
+                <span class="nav-label">Profile</span>
+            </a>
+        </div>
+    </nav>
+
+    <!-- Custom GSAP Logic -->
+    <script src="script.js"></script>
+</body>
+</html>

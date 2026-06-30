@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Aura Interiors - Home</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="light-theme">
+
+    <!-- iOS Style Header -->
+    <header class="ios-header">
+        <div class="time">9:41</div>
+        <div class="dynamic-island">
+            <span class="island-content">Aura</span>
+            <div class="notification-content">
+                <i class="fa-solid fa-bell notification-icon"></i>
+                <div class="notification-text">
+                    <strong>Aura Interiors</strong>
+                    <span id="notif-message">Welcome to Aura</span>
+                </div>
+            </div>
+        </div>
+        <div class="status-icons">
+            <i class="fa-solid fa-signal"></i>
+            <i class="fa-solid fa-wifi"></i>
+            <i class="fa-solid fa-battery-full"></i>
+        </div>
+    </header>
+
+    <main class="app-content">
+        <!-- Hero Parallax -->
+        <section id="home" class="hero-section parallax-container">
+            <div class="parallax-layer bg-image" data-speed="0.4"></div>
+            <div class="hero-content">
+                <h1 class="animate-up">Elevate Your Space</h1>
+                <p class="animate-up delay-100">Minimalist & timeless interior design.</p>
+                <button class="ios-btn primary animate-up delay-200">Book Consultation</button>
+            </div>
+        </section>
+
+        <!-- Bento Grid Portfolio -->
+        <section id="portfolio" class="section-padding">
+            <div class="section-header animate-up">
+                <h2>Featured Projects</h2>
+            </div>
+            
+            <div class="bento-grid">
+                <!-- Large Feature (spans 2 columns) -->
+                <div class="bento-item feature-large ios-card animate-up">
+                    <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?q=80&w=800&auto=format&fit=crop" alt="Modern Living Room">
+                    <div class="card-overlay">
+                        <h3>The Horizon</h3>
+                        <p>Living Room</p>
+                    </div>
+                </div>
+                
+                <!-- Regular Items -->
+                <div class="bento-item ios-card animate-up delay-100">
+                    <img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?q=80&w=400&auto=format&fit=crop" alt="Minimalist Bedroom">
+                    <div class="card-overlay">
+                        <h3>Zen Retreat</h3>
+                        <p>Bedroom Suite</p>
+                    </div>
+                </div>
+                
+                <div class="bento-item ios-card animate-up delay-200">
+                    <img src="https://images.unsplash.com/photo-1556912172-45b7abe8b7e1?q=80&w=400&auto=format&fit=crop" alt="Sleek Kitchen">
+                    <div class="card-overlay">
+                        <h3>Onyx Noir</h3>
+                        <p>Modern Kitchen</p>
+                    </div>
+                </div>
+
+                <!-- Tall Feature (spans 2 rows) -->
+                <div class="bento-item feature-tall ios-card animate-up">
+                    <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?q=80&w=600&auto=format&fit=crop" alt="Dining Room">
+                    <div class="card-overlay">
+                        <h3>Warm Minimalism</h3>
+                        <p>Dining Area</p>
+                    </div>
+                </div>
+                
+                <div class="bento-item ios-card animate-up delay-100">
+                    <img src="https://images.unsplash.com/photo-1600566753086-00f18efc2291?q=80&w=400&auto=format&fit=crop" alt="Home Office">
+                    <div class="card-overlay">
+                        <h3>Creative Studio</h3>
+                        <p>Home Office</p>
+                    </div>
+                </div>
+
+                <div class="bento-item ios-card animate-up delay-200">
+                    <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?q=80&w=400&auto=format&fit=crop" alt="Bathroom">
+                    <div class="card-overlay">
+                        <h3>Marble Oasis</h3>
+                        <p>Master Bath</p>
+                    </div>
+                </div>
+
+                <!-- More Projects Added -->
+                <div class="bento-item feature-large ios-card animate-up">
+                    <img src="https://images.unsplash.com/photo-1615529182904-14819c35db37?q=80&w=800&auto=format&fit=crop" alt="Sunroom">
+                    <div class="card-overlay">
+                        <h3>Solaris</h3>
+                        <p>Modern Sunroom</p>
+                    </div>
+                </div>
+
+                <div class="bento-item ios-card animate-up delay-100">
+                    <img src="https://images.unsplash.com/photo-1593696140826-c58b021acf8b?q=80&w=400&auto=format&fit=crop" alt="Minimalist Entryway">
+                    <div class="card-overlay">
+                        <h3>The Portal</h3>
+                        <p>Entryway</p>
+                    </div>
+                </div>
+
+                <div class="bento-item ios-card animate-up delay-200">
+                    <img src="https://images.unsplash.com/photo-1505691938895-1758d7feb511?q=80&w=400&auto=format&fit=crop" alt="Outdoor Patio">
+                    <div class="card-overlay">
+                        <h3>Veranda</h3>
+                        <p>Outdoor Living</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="section-padding">
+            <div class="section-header animate-up">
+                <h2>Our Services</h2>
+            </div>
+            
+            <div class="ios-list animate-up delay-100">
+                <div class="list-item">
+                    <div class="item-icon bg-blue"><i class="fa-solid fa-couch"></i></div>
+                    <div class="item-content">
+                        <h3>Full-Service Design</h3>
+                        <p>Concept to completion.</p>
+                    </div>
+                    <i class="fa-solid fa-chevron-right item-arrow"></i>
+                </div>
+                <div class="list-divider"></div>
+                
+                <div class="list-item">
+                    <div class="item-icon bg-orange"><i class="fa-solid fa-pen-ruler"></i></div>
+                    <div class="item-content">
+                        <h3>Space Planning</h3>
+                        <p>Optimizing layout and flow.</p>
+                    </div>
+                    <i class="fa-solid fa-chevron-right item-arrow"></i>
+                </div>
+                <div class="list-divider"></div>
+                
+                <div class="list-item">
+                    <div class="item-icon bg-purple"><i class="fa-solid fa-lightbulb"></i></div>
+                    <div class="item-content">
+                        <h3>Consultation</h3>
+                        <p>Virtual or in-person advice.</p>
+                    </div>
+                    <i class="fa-solid fa-chevron-right item-arrow"></i>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Parallax -->
+        <section id="about" class="about-section parallax-container animate-up">
+            <div class="parallax-layer about-bg" data-speed="0.2"></div>
+            <div class="about-glass-card ios-card">
+                <h2>Designing for life.</h2>
+                <p>We create spaces that reflect your personality and enhance your daily living through thoughtful, modern design.</p>
+            </div>
+        </section>
+
+        <!-- Extra spacing for bottom bar -->
+        <div style="height: 120px;"></div>
+    </main>
+
+    <!-- iOS Bottom Tab Bar -->
+    <nav class="ios-tab-bar">
+        <a href="#home" class="tab-item active" data-target="home">
+            <i class="fa-solid fa-house"></i>
+            <span>Home</span>
+        </a>
+        <a href="#portfolio" class="tab-item" data-target="portfolio">
+            <i class="fa-solid fa-layer-group"></i>
+            <span>Projects</span>
+        </a>
+        <a href="#services" class="tab-item" data-target="services">
+            <i class="fa-solid fa-compass"></i>
+            <span>Services</span>
+        </a>
+    </nav>
+
+    <script src="script.js"></script>
+</body>
+</html>

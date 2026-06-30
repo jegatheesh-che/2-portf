@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>MAXIMALISM | CREATOR</title>
+    
+    <link rel="stylesheet" href="styles.css">
+    
+    <!-- GSAP & ScrollTrigger -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    
+    <!-- FontAwesome for App Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Custom Cursor -->
+    <div class="custom-cursor"></div>
+
+    <!-- Desktop Navigation -->
+    <nav class="desktop-nav">
+        <a href="#" style="font-family: var(--font-serif); font-style: italic;">JAXON.VLOGS</a>
+        <div class="nav-links">
+            <a href="#feed">Feed</a>
+            <a href="#merch">Merch</a>
+        </div>
+    </nav>
+
+    <div class="sticker" style="top: 20%; left: 10%;">NEW VIDEO 🔥</div>
+    <div class="sticker" style="top: 60%; right: 5%; background: var(--hot-pink); transform: rotate(15deg);">SUBSCRIBE NOW</div>
+
+    <!-- Hero Section -->
+    <section class="section hero">
+        <h1 class="text-massive text-clash">CHAOS</h1>
+        <h1 class="text-massive text-stroke" style="margin-top: -50px; z-index: 2;">IS MY</h1>
+        <h1 class="text-massive text-serif" style="margin-top: -30px; color: var(--hot-pink);">CANVAS.</h1>
+    </section>
+
+    <!-- Marquee -->
+    <section class="marquee-container">
+        <div class="marquee-text m-text-1">
+            NEW VLOG DROPPING FRIDAY // SMASH THAT LIKE // MERCH LIVE NOW // 
+            NEW VLOG DROPPING FRIDAY // SMASH THAT LIKE // MERCH LIVE NOW //
+        </div>
+    </section>
+
+    <!-- Pinned Gallery Section (The "More Scroll to Explore" feature) -->
+    <section id="feed" class="section gallery-pin-wrap">
+        <div class="gallery-center-text">
+            <h2 class="text-massive text-stroke-pink">THE FEED</h2>
+        </div>
+        
+        <!-- Images that will fly in from outside the viewport -->
+        <img src="https://images.unsplash.com/photo-1542332213-9b5a5a3fad35?q=80&w=800&auto=format&fit=crop" class="fly-img fly-1" alt="Vlog">
+        <img src="https://images.unsplash.com/photo-1550684848-fac1c5b4e853?q=80&w=800&auto=format&fit=crop" class="fly-img fly-2" alt="Vlog">
+        <img src="https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?q=80&w=800&auto=format&fit=crop" class="fly-img fly-3" alt="Vlog">
+        <img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?q=80&w=800&auto=format&fit=crop" class="fly-img fly-4" alt="Vlog">
+    </section>
+
+    <!-- Marquee Opposite -->
+    <section class="marquee-container" style="background: var(--hot-pink); color: var(--chrome-yellow); border-color: black;">
+        <div class="marquee-text m-text-2">
+            LIMITED EDITION APPAREL // DON'T MISS OUT // BUY NOW OR CRY LATER // 
+            LIMITED EDITION APPAREL // DON'T MISS OUT // BUY NOW OR CRY LATER // 
+        </div>
+    </section>
+
+    <!-- Merch Section -->
+    <section id="merch" class="section merch-section">
+        <h2 class="text-massive text-clash" style="text-align: center;">THE DROP</h2>
+        
+        <div class="merch-grid">
+            <div class="merch-item">
+                <img src="https://images.unsplash.com/photo-1576566588028-4147f3842f27?q=80&w=800&auto=format&fit=crop" alt="Merch" class="merch-img">
+                <h3 style="font-size: 2rem;">ACID HOODIE</h3>
+                <h4 style="color: var(--neon-green); font-size: 1.5rem;">$65.00</h4>
+            </div>
+            
+            <div class="merch-item">
+                <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?q=80&w=800&auto=format&fit=crop" alt="Merch" class="merch-img">
+                <h3 style="font-size: 2rem;">CHAOS TEE</h3>
+                <h4 style="color: var(--neon-green); font-size: 1.5rem;">$35.00</h4>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mobile App Bottom Nav -->
+    <nav class="mobile-nav">
+        <div class="mobile-nav-inner">
+            <a href="#" class="nav-btn active">
+                <i class="fas fa-home"></i>
+                <span class="nav-label">HOME</span>
+            </a>
+            <a href="#feed" class="nav-btn">
+                <i class="fas fa-video"></i>
+                <span class="nav-label">FEED</span>
+            </a>
+            <a href="#merch" class="nav-btn">
+                <i class="fas fa-shopping-cart"></i>
+                <span class="nav-label">MERCH</span>
+            </a>
+            <a href="#" class="nav-btn">
+                <i class="fas fa-envelope"></i>
+                <span class="nav-label">PING ME</span>
+            </a>
+        </div>
+    </nav>
+
+    <!-- Custom GSAP Logic -->
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anand Photography - Skeuomorphic Design</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Courier+Prime:wght@400;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+</head>
+<body>
+    
+    <div class="desk-background">
+        <!-- Main Camera Interface Wrapper -->
+        <main class="camera-body">
+            
+            <header class="camera-top-plate">
+                <div class="dials">
+                    <div class="dial iso-dial">
+                        <div class="dial-ridges"></div>
+                        <span class="dial-label">ISO</span>
+                    </div>
+                    <div class="dial shutter-speed-dial">
+                        <div class="dial-ridges"></div>
+                        <span class="dial-label">SS</span>
+                    </div>
+                </div>
+                
+                <div class="viewfinder">
+                    <div class="viewfinder-glass"></div>
+                </div>
+                
+                <button class="shutter-button" id="shutterBtn">
+                    <div class="shutter-inner"></div>
+                </button>
+            </header>
+
+            <section class="camera-leather">
+                <div class="lens-mount">
+                    <div class="lens-barrel">
+                        <div class="lens-glass">
+                            <div class="lens-reflection"></div>
+                        </div>
+                    </div>
+                    <h1 class="brand-engraving">ANAND</h1>
+                </div>
+
+                <!-- Portfolio Gallery styled as polaroids pinned to a board -->
+                <div class="photo-album-corkboard">
+                    <div class="polaroid p-1">
+                        <div class="photo-container">
+                            <img src="https://images.unsplash.com/photo-1542038784456-1ea8e935640e?q=80&w=800&auto=format&fit=crop" alt="Photography 1">
+                        </div>
+                        <div class="caption">Street lights, 2024</div>
+                        <div class="pin"></div>
+                    </div>
+                    <div class="polaroid p-2">
+                        <div class="photo-container">
+                            <img src="https://images.unsplash.com/photo-1516801716353-2ceca60d6ee0?q=80&w=800&auto=format&fit=crop" alt="Photography 2">
+                        </div>
+                        <div class="caption">Forest path</div>
+                        <div class="pin"></div>
+                    </div>
+                    <div class="polaroid p-3">
+                        <div class="photo-container">
+                            <img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?q=80&w=800&auto=format&fit=crop" alt="Photography 3">
+                        </div>
+                        <div class="caption">Portrait study</div>
+                        <div class="pin"></div>
+                    </div>
+                </div>
+
+            </section>
+            
+            <!-- Hidden Flash effect -->
+            <div id="flash" class="flash-overlay"></div>
+            
+        </main>
+        
+        <div class="notebook">
+            <div class="spiral-binding"></div>
+            <h2>About Anand</h2>
+            <p>Capturing beautiful moments through the lens. Specializing in portrait and landscape photography.</p>
+            <p><strong>Contact:</strong> hello@anandphotography.com</p>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

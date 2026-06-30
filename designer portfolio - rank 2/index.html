@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Randy Fahmi - Portfolio</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Rubik+Mono+One&display=swap" rel="stylesheet">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        portfolioCream: '#e6e6e2',
+                        portfolioYellow: '#f1aa17',
+                        portfolioDark: '#232323',
+                    },
+                    fontFamily: {
+                        sans: ['Plus Jakarta Sans', 'sans-serif'],
+                        display: ['Rubik Mono One', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .stroke-text {
+            -webkit-text-stroke: 2px rgba(35, 35, 35, 0.15);
+            color: transparent;
+        }
+        .rotated-vertical-text {
+            writing-mode: vertical-rl;
+            transform: rotate(180deg);
+        }
+    </style>
+</head>
+<body class="bg-portfolioCream text-portfolioDark font-sans selection:bg-portfolioYellow selection:text-portfolioDark">
+
+    <!-- Right Sidebar Fixed Stamp Accent (From image) -->
+    <div class="hidden md:flex fixed right-4 top-1/2 -translate-y-1/2 flex-col items-center justify-between h-5/6 pointer-events-none z-50 text-[10px] font-bold tracking-widest text-portfolioDark/40 uppercase">
+        <div class="rotated-vertical-text">RANDY ✦ 2025</div>
+        <div class="rotated-vertical-text">RANDY ✦ 2025</div>
+        <div class="rotated-vertical-text">RANDY ✦ 2025</div>
+    </div>
+
+    <!-- ==========================================
+         SECTION 1: HERO
+         ========================================== -->
+    <section class="relative min-h-screen flex flex-col justify-center px-6 md:px-16 lg:px-32 overflow-hidden py-12">
+        <!-- Huge Background Number '01' -->
+        <div class="absolute -left-10 top-1/4 text-[24rem] font-extrabold stroke-text font-display leading-none select-none pointer-events-none z-0">
+            01
+        </div>
+
+        <!-- Decorative Small Color Circles (Top Left) -->
+        <div class="absolute top-8 left-8 flex gap-1">
+            <span class="w-4 h-4 rounded-full bg-portfolioYellow"></span>
+            <span class="w-4 h-4 rounded-full bg-portfolioDark/20"></span>
+        </div>
+
+        <div class="max-w-7xl mx-auto w-full grid grid-cols-1 lg:grid-cols-12 gap-8 items-center relative z-10">
+            <!-- Left Header Content -->
+            <div class="lg:col-span-7 space-y-6">
+                <!-- Floating Icons / Doodles Mockups -->
+                <div class="flex gap-6 text-portfolioDark/60 text-2xl mb-2 animate-bounce">
+                    <i class="fa-solid fa-laptop-code"></i>
+                    <i class="fa-solid fa-wand-magic-sparkles"></i>
+                </div>
+
+                <div class="relative inline-block">
+                    <span class="absolute -top-5 left-0 text-portfolioYellow text-4xl font-black">“</span>
+                    <span class="bg-portfolioYellow text-portfolioDark px-3 py-1 text-xs font-extrabold uppercase tracking-wider rounded-sm shadow-sm">
+                        Creative Visual
+                    </span>
+                    <h1 class="text-6xl md:text-8xl font-black font-display tracking-tight text-portfolioDark leading-none mt-2 uppercase">
+                        PORTO<br><span class="text-portfolioDark">FOLO</span><span class="text-portfolioYellow">.</span>
+                    </h1>
+                </div>
+
+                <div class="flex items-center gap-4 pt-4">
+                    <div class="w-10 h-10 rounded-full border-2 border-portfolioDark flex items-center justify-center text-sm font-bold">
+                        <i class="fa-solid fa-chevron-right"></i>
+                    </div>
+                    <p class="font-extrabold text-lg tracking-tight">Randy Fahmi</p>
+                </div>
+            </div>
+
+            <!-- Right Hero Image with Geometric Yellow Backdrop -->
+            <div class="lg:col-span-5 relative flex justify-center lg:justify-end">
+                <div class="relative w-80 h-80 sm:w-96 sm:h-96">
+                    <!-- The signature circular + straight edge custom yellow backdrop -->
+                    <div class="absolute inset-0 bg-portfolioYellow rounded-tl-[100px] rounded-br-[100px] rounded-tr-full shadow-lg"></div>
+                    
+                    <!-- Main Profile Image cut-out placeholder -->
+                    <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?q=80&w=1000&auto=format&fit=crop" 
+                         alt="Randy Fahmi Presentation" 
+                         class="absolute bottom-0 right-4 h-[110%] w-auto object-cover grayscale brightness-95 contrast-105 z-10 rounded-br-[100px]">
+                    
+                    <!-- Overlay Frame Lines -->
+                    <div class="absolute -left-4 top-1/2 w-48 h-48 border border-portfolioDark/30 rounded-full pointer-events-none"></div>
+                </div>
+
+                <!-- Floating Label Tag -->
+                <div class="absolute bottom-4 left-0 bg-portfolioCream border-l-4 border-portfolioYellow p-3 shadow-md max-w-[180px] z-20">
+                    <p class="text-[10px] font-bold text-gray-500 uppercase tracking-wider">Selected Best</p>
+                    <p class="text-xs font-extrabold text-portfolioDark">Graphic Design Until 2025</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Separator Line Bar -->
+    <div class="w-full flex items-center px-6 md:px-16 lg:px-32 gap-4">
+        <span class="text-xs font-black uppercase tracking-widest text-portfolioDark/60 whitespace-nowrap">About</span>
+        <div class="w-full h-[2px] bg-portfolioDark/20"></div>
+        <div class="w-8 h-8 rounded-full border border-portfolioDark/20 flex items-center justify-center shrink-0"><i class="fa-solid fa-chevron-right text-xs"></i></div>
+    </div>
+
+    <!-- ==========================================
+         SECTION 2: ABOUT, EDUCATION & EXPERIENCE
+         ========================================== -->
+    <section class="py-20 px-6 md:px-16 lg:px-32 relative">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12">
+            
+            <!-- Left Side: Profile & QR Contact Card -->
+            <div class="lg:col-span-4 space-y-8">
+                <!-- Half-bordered Avatar Layout -->
+                <div class="relative w-max mx-auto lg:mx-0">
+                    <div class="absolute -bottom-3 -right-3 w-full h-full border-4 border-portfolioYellow rounded-2xl z-0"></div>
+                    <div class="relative w-64 h-80 rounded-2xl overflow-hidden border-4 border-portfolioDark bg-portfolioDark z-10">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=1000&auto=format&fit=crop" 
+                             alt="Randy Fahmi Profile portrait" 
+                             class="w-full h-full object-cover grayscale brightness-110">
+                    </div>
+                </div>
+
+                <!-- Contact Info Panel with Mock QR code -->
+                <div class="bg-portfolioYellow text-portfolioDark rounded-2xl p-6 shadow-md border-2 border-portfolioDark flex items-center gap-4 max-w-sm mx-auto lg:mx-0">
+                    <!-- Mock QR Box -->
+                    <div class="w-20 h-20 bg-portfolioDark text-portfolioYellow p-2 rounded-lg flex flex-wrap gap-1 items-center justify-center shrink-0">
+                        <i class="fa-solid fa-qrcode text-4xl"></i>
+                    </div>
+                    <div class="space-y-1">
+                        <h4 class="font-extrabold text-base border-b border-portfolioDark/30 pb-1 uppercase tracking-tight">Let's Work Together :</h4>
+                        <ul class="text-[11px] font-bold space-y-0.5 text-portfolioDark/90">
+                            <li><i class="fa-regular fa-envelope mr-1"></i> randyfahmi902@gmail.com</li>
+                            <li><i class="fa-brands fa-whatsapp mr-1"></i> +62 8223 4498 123</li>
+                            <li><i class="fa-brands fa-instagram mr-1"></i> @randy_fahmi</li>
+                            <li><i class="fa-solid fa-link mr-1"></i> lynk.id/randy_fahmi</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right Side: Bio, Education, Software & Experience Grid -->
+            <div class="lg:col-span-8 space-y-10">
+                <!-- Bio Title and Paragraph -->
+                <div class="space-y-4">
+                    <h3 class="text-4xl font-black font-display text-portfolioDark flex items-center gap-2">
+                        <span class="text-portfolioYellow">“</span> HELLO<span class="text-portfolioYellow">.</span>
+                    </h3>
+                    <div class="text-sm font-medium text-portfolioDark/80 space-y-4 max-w-2xl leading-relaxed">
+                        <p>
+                            I'm <strong class="text-portfolioDark font-extrabold">Randy Fahmi</strong>, a self-taught graphic designer & IT with over 9 years of experience. I love creating visuals that don't just look good - they tell a story. From social media content to brochures and billboards, I enjoy bringing ideas to life.
+                        </p>
+                        <p>
+                            I also explore photography and videography to add more depth to my work. For me, design is all about connecting ideas with people in a creative way.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Education & Software Skills Subgrid -->
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8 pt-4 border-t border-portfolioDark/10">
+                    <!-- Education column -->
+                    <div>
+                        <h4 class="text-sm font-black uppercase tracking-wider text-portfolioDark border-b-2 border-portfolioYellow w-max pb-1 mb-4">Education</h4>
+                        <div class="flex items-start gap-4">
+                            <span class="text-xl font-black font-display text-portfolioDark/30">2012-<br>2015</span>
+                            <div>
+                                <h5 class="font-extrabold text-base text-portfolioDark">Informatics Engineering</h5>
+                                <p class="text-xs text-portfolioDark/70 font-semibold">Muhammadiyah University of Jember</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Software Skill column -->
+                    <div>
+                        <h4 class="text-sm font-black uppercase tracking-wider text-portfolioDark border-b-2 border-portfolioYellow w-max pb-1 mb-4">Software Skill</h4>
+                        <div class="flex flex-wrap gap-2">
+                            <!-- Software Badges styling matching image app icons -->
+                            <span class="w-9 h-9 bg-[#1d1933] text-[#5552ff] rounded font-bold flex items-center justify-center text-xs shadow-sm" title="Premiere Pro">Pr</span>
+                            <span class="w-9 h-9 bg-[#261403] text-[#ff8e00] rounded font-bold flex items-center justify-center text-xs shadow-sm" title="Illustrator">Ai</span>
+                            <span class="w-9 h-9 bg-[#001c2b] text-[#00a8ff] rounded font-bold flex items-center justify-center text-xs shadow-sm" title="Photoshop">Ps</span>
+                            <span class="w-9 h-9 bg-[#0a2333] text-[#00c0ff] rounded font-bold flex items-center justify-center text-xs shadow-sm" title="Lightroom">Lr</span>
+                            <span class="w-9 h-9 bg-portfolioDark text-white rounded font-bold flex items-center justify-center text-xs shadow-sm"><i class="fa-solid fa-video"></i></span>
+                            <span class="w-9 h-9 bg-portfolioDark text-white rounded font-bold flex items-center justify-center text-xs shadow-sm"><i class="fa-solid fa-bezier-curve"></i></span>
+                            <span class="w-9 h-9 bg-portfolioDark text-white rounded font-bold flex items-center justify-center text-xs shadow-sm"><i class="fa-solid fa-pen-nib"></i></span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Working Experience Grid -->
+                <div class="pt-6 border-t border-portfolioDark/10">
+                    <h4 class="text-sm font-black uppercase tracking-wider text-portfolioDark border-b-2 border-portfolioYellow w-max pb-1 mb-6">Working Experience</h4>
+                    
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-x-8 gap-y-6 text-xs">
+                        <div class="space-y-1">
+                            <h5 class="font-extrabold text-portfolioDark">IT Staff</h5>
+                            <p class="text-portfolioDark/70 font-medium">PT. Evolusi Teknologi Indonesia</p>
+                            <p class="text-[10px] text-portfolioYellow font-bold uppercase">May 2015 - May 2017</p>
+                        </div>
+                        <div class="space-y-1">
+                            <h5 class="font-extrabold text-portfolioDark">Graphic Design</h5>
+                            <p class="text-portfolioDark/70 font-medium">Jember Mini Zoo</p>
+                            <p class="text-[10px] text-portfolioYellow font-bold uppercase">October 2020 - August 2022</p>
+                        </div>
+                        <div class="space-y-1">
+                            <h5 class="font-extrabold text-portfolioDark">IT Staff</h5>
+                            <p class="text-portfolioDark/70 font-medium">PT. Lippo Malls Indonesia</p>
+                            <p class="text-[10px] text-portfolioYellow font-bold uppercase">May 2017 - December 2018</p>
+                        </div>
+                        <div class="space-y-1">
+                            <h5 class="font-extrabold text-portfolioDark">Graphic Design & Content Creator</h5>
+                            <p class="text-portfolioDark/70 font-medium">PT. Sepakat Menjala Berkat</p>
+                            <p class="text-[10px] text-portfolioYellow font-bold uppercase">August 2022 - June 2024</p>
+                        </div>
+                        <div class="space-y-1">
+                            <h5 class="font-extrabold text-portfolioDark">IT Supervisor & Graphic Design</h5>
+                            <p class="text-portfolioDark/70 font-medium">Swiss-Belhotel Kemayoran - Jakarta</p>
+                            <p class="text-[10px] text-portfolioYellow font-bold uppercase">January 2019 - September 2020</p>
+                        </div>
+                        <div class="space-y-1">
+                            <h5 class="font-extrabold text-portfolioDark">IT & Graphic Design (Freelance)</h5>
+                            <p class="text-portfolioDark/70 font-medium">Self-Employed</p>
+                            <p class="text-[10px] text-portfolioYellow font-bold uppercase">2018 - Present</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Separator Line Bar -->
+    <div class="w-full flex items-center px-6 md:px-16 lg:px-32 gap-4">
+        <span class="text-xs font-black uppercase tracking-widest text-portfolioDark/60 whitespace-nowrap">Table Of Content</span>
+        <div class="w-full h-[2px] bg-portfolioDark/20"></div>
+        <div class="w-8 h-8 rounded-full border border-portfolioDark/20 flex items-center justify-center shrink-0"><i class="fa-solid fa-chevron-right text-xs"></i></div>
+    </div>
+
+    <!-- ==========================================
+         SECTION 3: TABLE OF CONTENT (SERVICES)
+         ========================================== -->
+    <section class="py-24 px-6 md:px-16 lg:px-32 relative">
+        <!-- Huge Background Backdrop Text '03' -->
+        <div class="absolute -left-10 bottom-0 text-[24rem] font-extrabold stroke-text font-display leading-none select-none pointer-events-none z-0">
+            03
+        </div>
+
+        <div class="max-w-7xl mx-auto relative z-10 text-center">
+            <!-- Outlined Background Title effect -->
+            <div class="relative inline-block mb-16">
+                <span class="absolute inset-0 text-4xl md:text-6xl font-black font-display stroke-text uppercase tracking-tight select-none pointer-events-none">
+                    TABLE OF CONTENT
+                </span>
+                <h2 class="relative text-4xl md:text-6xl font-black font-display text-portfolioDark uppercase tracking-tight">
+                    TABLE <span class="bg-portfolioYellow text-portfolioDark px-2 py-0.5 rounded-md">OF</span> CONTENT
+                </h2>
+            </div>
+
+            <!-- Services Row Cards Grid Layout -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                
+                <!-- CARD 1 -->
+                <div class="bg-portfolioYellow text-portfolioDark rounded-[2rem] p-6 shadow-md border-2 border-portfolioDark flex flex-col items-center justify-between min-h-[220px] group hover:-translate-y-2 transition duration-300">
+                    <div class="w-16 h-16 flex items-center justify-center text-4xl bg-portfolioCream/30 rounded-xl mt-4">
+                        <i class="fa-solid fa-bezier-curve"></i>
+                    </div>
+                    <div class="w-full bg-portfolioDark text-portfolioCream font-black py-2 rounded-xl text-xs uppercase tracking-wider mt-6 group-hover:bg-black transition">
+                        Graphic Design
+                    </div>
+                </div>
+
+                <!-- CARD 2 -->
+                <div class="bg-portfolioYellow text-portfolioDark rounded-[2rem] p-6 shadow-md border-2 border-portfolioDark flex flex-col items-center justify-between min-h-[220px] group hover:-translate-y-2 transition duration-300">
+                    <div class="w-16 h-16 flex items-center justify-center text-4xl bg-portfolioCream/30 rounded-xl mt-4">
+                        <i class="fa-solid fa-camera"></i>
+                    </div>
+                    <div class="w-full bg-portfolioDark text-portfolioCream font-black py-2 rounded-xl text-xs uppercase tracking-wider mt-6 group-hover:bg-black transition">
+                        Photographer
+                    </div>
+                </div>
+
+                <!-- CARD 3 -->
+                <div class="bg-portfolioYellow text-portfolioDark rounded-[2rem] p-6 shadow-md border-2 border-portfolioDark flex flex-col items-center justify-between min-h-[220px] group hover:-translate-y-2 transition duration-300">
+                    <div class="w-16 h-16 flex items-center justify-center text-4xl bg-portfolioCream/30 rounded-xl mt-4">
+                        <i class="fa-solid fa-video"></i>
+                    </div>
+                    <div class="w-full bg-portfolioDark text-portfolioCream font-black py-2 rounded-xl text-xs uppercase tracking-wider mt-6 group-hover:bg-black transition">
+                        Videographer
+                    </div>
+                </div>
+
+                <!-- CARD 4 -->
+                <div class="bg-portfolioYellow text-portfolioDark rounded-[2rem] p-6 shadow-md border-2 border-portfolioDark flex flex-col items-center justify-between min-h-[220px] group hover:-translate-y-2 transition duration-300">
+                    <div class="w-16 h-16 flex items-center justify-center text-4xl bg-portfolioCream/30 rounded-xl mt-4">
+                        <i class="fa-solid fa-sliders"></i>
+                    </div>
+                    <div class="w-full bg-portfolioDark text-portfolioCream font-black py-2 rounded-xl text-xs uppercase tracking-wider mt-6 group-hover:bg-black transition">
+                        Video & Photo Editor
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+</body>
+</html>

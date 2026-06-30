@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jegatheesh | Creative Web Developer Portfolio</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body, html {
+            width: 100%;
+            height: 100%;
+            background-color: #030303;
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            color: #ffffff;
+            overflow-x: hidden;
+            scroll-behavior: smooth;
+        }
+
+        /* 3D WebGL Background Container */
+        #canvas-container {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100vh;
+            z-index: 1;
+            pointer-events: none;
+        }
+
+        /* Minimal Fixed Header Navigation */
+        header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            padding: 30px 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            z-index: 10;
+        }
+
+        .logo {
+            font-size: 1.25rem;
+            font-weight: 800;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            background: linear-gradient(45deg, #00f2fe, #4facfe);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        nav a {
+            color: #8c8c8c;
+            text-decoration: none;
+            font-size: 0.9rem;
+            letter-spacing: 1px;
+            transition: color 0.3s;
+            margin-left: 30px;
+        }
+
+        nav a:hover {
+            color: #00f2fe;
+        }
+
+        /* Main Scrollable Layout Container */
+        main {
+            position: relative;
+            z-index: 2;
+            width: 100%;
+        }
+
+        section {
+            width: 100%;
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            padding: 0 10%;
+        }
+
+        .content-box {
+            max-width: 700px;
+            opacity: 0;
+            transform: translateY(50px);
+        }
+
+        /* Typography Styling */
+        .tagline {
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 4px;
+            color: #00f2fe;
+            margin-bottom: 15px;
+            font-weight: 600;
+        }
+
+        h1 {
+            font-size: clamp(2.5rem, 6vw, 4.5rem);
+            font-weight: 800;
+            line-height: 1.1;
+            margin-bottom: 25px;
+            letter-spacing: -2px;
+        }
+
+        p {
+            font-size: clamp(1rem, 1.8vw, 1.2rem);
+            line-height: 1.7;
+            color: #a0a0a0;
+            margin-bottom: 30px;
+        }
+
+        /* Decorative Project Cards Grid layout */
+        .project-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+            margin-top: 20px;
+        }
+
+        .project-card {
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            padding: 20px;
+            border-radius: 8px;
+            backdrop-filter: blur(10px);
+            transition: all 0.3s ease;
+        }
+
+        .project-card:hover {
+            border-color: #00f2fe;
+            background: rgba(0, 242, 254, 0.02);
+            transform: translateY(-5px);
+        }
+
+        .project-card h3 {
+            font-size: 1.1rem;
+            margin-bottom: 8px;
+            color: #fff;
+        }
+
+        .project-card p {
+            font-size: 0.85rem;
+            margin-bottom: 0;
+            line-height: 1.4;
+        }
+
+        /* Action Buttons */
+        .btn {
+            display: inline-block;
+            padding: 12px 30px;
+            background: linear-gradient(45deg, #4facfe, #00f2fe);
+            color: #000;
+            font-weight: 700;
+            text-decoration: none;
+            border-radius: 4px;
+            letter-spacing: 1px;
+            font-size: 0.9rem;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 20px rgba(0, 242, 254, 0.3);
+        }
+
+        /* Global Footer Progress Indicators */
+        .scroll-hint {
+            position: fixed;
+            bottom: 40px;
+            right: 5%;
+            z-index: 3;
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            color: #444;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- WebGL Background Scene Target Canvas -->
+    <div id="canvas-container"></div>
+
+    <!-- Minimal Overlay Header Navigation -->
+    <header>
+        <div class="logo">JEGATHEESH.FUN</div>
+        <nav>
+            <a href="#about">About</a>
+            <a href="#projects">Work</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <div class="scroll-hint">Scroll down / Move Mouse</div>
+
+    <!-- Scroll Canvas Document Node Architecture -->
+    <main>
+        <!-- SECTION 1: HERO VIEW -->
+        <section id="about">
+            <div class="content-box">
+                <div class="tagline">Creative Web Studio</div>
+                <h1>Building Next-Gen<br>Digital Experiences.</h1>
+                <p>I am Jegatheesh, a front-end developer and creative coder specializing in immersive web engineering, full-stack digital builds, and modern interactive solutions.</p>
+                <a href="#projects" class="btn">Explore My Work</a>
+            </div>
+        </section>
+
+        <!-- SECTION 2: ARCHITECTURE / SHOWCASE -->
+        <section id="projects">
+            <div class="content-box">
+                <div class="tagline">Selected Productions</div>
+                <h1>Featured Projects.</h1>
+                <p>Fusing performance front-ends with elegant functionality. Here is a glance into my digital deployment engine:</p>
+                
+                <div class="project-grid">
+                    <div class="project-card">
+                        <h3>Bikers Garage Bro</h3>
+                        <p>A sleek, customized online hub engineered specifically for high-end motorcycle showcases and enthusiast ecosystems.</p>
+                    </div>
+                    <div class="project-card">
+                        <h3>Hardware &amp; IoT Systems</h3>
+                        <p>Integrating microcontrollers and dynamic interfaces to track environmental metrics in real-time over cloud pipelines.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 3: CALL TO ACTION -->
+        <section id="contact">
+            <div class="content-box">
+                <div class="tagline">Let's Collaborate</div>
+                <h1>Launch Your Idea.</h1>
+                <p>Looking to elevate your digital presence or build a custom high-performance application? Let's connect and build something remarkable together.</p>
+                <a href="mailto:your-email@example.com" class="btn">Get In Touch</a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Essential Libraries: Three.js for 3D Space and GSAP + ScrollTrigger for fluid timelines -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+
+    <script>
+        // Initialize ScrollTrigger
+        gsap.registerPlugin(ScrollTrigger);
+
+        // --- THREE.JS INITIALIZATION ---
+        const container = document.getElementById('canvas-container');
+        const scene = new THREE.Scene();
+        
+        // Deep background atmosphere configuration
+        scene.fog = new THREE.FogExp2(0x030303, 0.012);
+
+        const camera = new THREE.PerspectiveCamera(70, window.innerWidth / window.innerHeight, 0.1, 1000);
+        camera.position.z = 45;
+
+        const renderer = new THREE.WebGLRenderer({ antialias: true });
+        renderer.setSize(window.innerWidth, window.innerHeight);
+        renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+        renderer.setClearColor(scene.fog.color);
+        container.appendChild(renderer.domElement);
+
+        // --- GENERATE CYAN/TEAL PARTICLES CONSTELLATION ---
+        const particleCount = 2500;
+        const coordinates = new Float32Array(particleCount * 3);
+        const baselineData = new Float32Array(particleCount * 3);
+
+        for(let i = 0; i < particleCount * 3; i += 3) {
+            // Distribute points in space using structured mathematical clusters
+            coordinates[i]     = (Math.random() - 0.5) * 120; // X
+            coordinates[i + 1] = (Math.random() - 0.5) * 120; // Y
+            coordinates[i + 2] = (Math.random() - 0.5) * 160; // Z
+
+            // Duplicate vectors for runtime wave modulation tracking
+            baselineData[i]     = coordinates[i];
+            baselineData[i + 1] = coordinates[i + 1];
+            baselineData[i + 2] = coordinates[i + 2];
+        }
+
+        const geometry = new THREE.BufferGeometry();
+        geometry.setAttribute('position', new THREE.BufferAttribute(coordinates, 3));
+
+        // Procedural design map generating soft glow particle textures
+        const getGlowTexture = () => {
+            const canvas = document.createElement('canvas');
+            canvas.width = 32;
+            canvas.height = 32;
+            const ctx = canvas.getContext('2d');
+            const gradient = ctx.createRadialGradient(16, 16, 0, 16, 16, 16);
+            gradient.addColorStop(0, 'rgba(0, 242, 254, 1)'); // Deep Cyan core
+            gradient.addColorStop(0.2, 'rgba(79, 172, 254, 0.8)'); // Bright blue midtone
+            gradient.addColorStop(1, 'rgba(0,0,0,0)');
+            ctx.fillStyle = gradient;
+            ctx.fillRect(0, 0, 32, 32);
+            
+            const tex = new THREE.Texture(canvas);
+            tex.needsUpdate = true;
+            return tex;
+        };
+
+        const material = new THREE.PointsMaterial({
+            size: 0.6,
+            map: getGlowTexture(),
+            transparent: true,
+            blending: THREE.AdditiveBlending,
+            depthWrite: false
+        });
+
+        const stellarField = new THREE.Points(geometry, material);
+        scene.add(stellarField);
+
+        // --- RATIO/MOUSE DATA CAPTURE SYSTEMS ---
+        const userMouse = { x: 0, y: 0, easeX: 0, easeY: 0 };
+        
+        window.addEventListener('mousemove', (event) => {
+            userMouse.x = (event.clientX / window.innerWidth) * 2 - 1;
+            userMouse.y = -(event.clientY / window.innerHeight) * 2 + 1;
+        });
+
+        // --- GSAP INTERACTIVE INTERPOLATION LINKING ---
+        // Smoothly bring typography sections forward on viewport intersection
+        const elements = document.querySelectorAll('.content-box');
+        elements.forEach((box) => {
+            gsap.to(box, {
+                opacity: 1,
+                y: 0,
+                duration: 1.4,
+                ease: "power3.out",
+                scrollTrigger: {
+                    trigger: box,
+                    start: "top 75%",
+                    end: "bottom 25%",
+                    toggleActions: "play reverse play reverse"
+                }
+            });
+        });
+
+        // Travel deep into the matrix coordinates based directly on DOM Scroll metrics
+        gsap.to(camera.position, {
+            z: -35,
+            ease: "none",
+            scrollTrigger: {
+                trigger: "main",
+                start: "top top",
+                end: "bottom bottom",
+                scrub: 1.5 // Adds structural momentum buffer to replicate elite creative designs
+            }
+        });
+
+        // --- REALTIME RENDERING LOOP (60FPS) ---
+        const clock = new THREE.Clock();
+
+        const engineLoop = () => {
+            requestAnimationFrame(engineLoop);
+
+            const elapsed = clock.getElapsedTime();
+
+            // Smooth mouse pointer coordinates through Linear Interpolation (lerp)
+            userMouse.easeX += (userMouse.x - userMouse.easeX) * 0.06;
+            userMouse.easeY += (userMouse.y - userMouse.easeY) * 0.06;
+
+            // Fluid camera parallax tracking coordinates
+            camera.position.x += (userMouse.easeX * 12 - camera.position.x) * 0.05;
+            camera.position.y += (userMouse.easeY * 12 - camera.position.y) * 0.05;
+            camera.lookAt(0, 0, camera.position.z - 40);
+
+            // Mutating geometry array indices to calculate procedural turbulence waves
+            const rawPositions = stellarField.geometry.attributes.position.array;
+            
+            for(let index = 0; index < particleCount; index++) {
+                const i3 = index * 3;
+                
+                const origX = baselineData[i3];
+                const origY = baselineData[i3 + 1];
+
+                // Complex multi-layered mathematical waves for fluid motion effects
+                const noiseX = Math.sin(elapsed * 0.8 + origY * 0.4) * 0.6;
+                const noiseY = Math.cos(elapsed * 0.6 + origX * 0.4) * 0.6;
+
+                rawPositions[i3] = origX + noiseX;
+                rawPositions[i3 + 1] = origY + noiseY;
+            }
+            
+            // Re-render pipeline notification sequence flag
+            stellarField.geometry.attributes.position.needsUpdate = true;
+
+            renderer.render(scene, camera);
+        };
+
+        engineLoop();
+
+        // --- RESPONSIVE ADJUSTMENT INTERCEPTOR ---
+        window.addEventListener('resize', () => {
+            camera.aspect = window.innerWidth / window.innerHeight;
+            camera.updateProjectionMatrix();
+            renderer.setSize(window.innerWidth, window.innerHeight);
+            renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+        });
+    </script>
+</body>
+</html>
